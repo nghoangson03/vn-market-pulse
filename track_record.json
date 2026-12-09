@@ -1,60 +1,60 @@
 {
-    "generatedAt":  "2026-12-08T09:00:38.4191061Z",
+    "generatedAt":  "2026-12-09T09:00:47.1111898Z",
     "startedTracking":  "2026-09-28",
     "overall":  {
                     "buy":  {
-                                "openCount":  6,
-                                "closedCount":  35,
+                                "openCount":  4,
+                                "closedCount":  37,
                                 "wins":  6,
-                                "losses":  29,
+                                "losses":  31,
                                 "expired":  0,
                                 "reversed":  0,
                                 "profitable":  6,
-                                "winRatePct":  17.1,
-                                "avgReturnPct":  -3.64,
+                                "winRatePct":  16.2,
+                                "avgReturnPct":  -3.84,
                                 "avgWinPct":  8.4,
-                                "avgLossPct":  -6.13,
+                                "avgLossPct":  -6.2,
                                 "mtmCount":  41,
-                                "mtmAvgReturnPct":  -3.06,
+                                "mtmAvgReturnPct":  -3.04,
                                 "mtmProfitablePct":  22,
-                                "mtmBenchmarkPct":  -2.55,
-                                "mtmAlphaPct":  -0.51
+                                "mtmBenchmarkPct":  -2.3,
+                                "mtmAlphaPct":  -0.74
                             },
                     "sell":  {
-                                 "openCount":  56,
-                                 "closedCount":  95,
-                                 "wins":  21,
+                                 "openCount":  55,
+                                 "closedCount":  97,
+                                 "wins":  23,
                                  "losses":  45,
                                  "expired":  12,
                                  "reversed":  17,
-                                 "profitable":  35,
-                                 "winRatePct":  36.8,
-                                 "avgReturnPct":  0.45,
-                                 "avgWinPct":  14.15,
+                                 "profitable":  37,
+                                 "winRatePct":  38.1,
+                                 "avgReturnPct":  0.8,
+                                 "avgWinPct":  14.42,
                                  "avgLossPct":  -6.95,
-                                 "mtmCount":  151,
-                                 "mtmAvgReturnPct":  2.31,
-                                 "mtmProfitablePct":  52.3,
-                                 "mtmBenchmarkPct":  2.28,
-                                 "mtmAlphaPct":  0.03
+                                 "mtmCount":  152,
+                                 "mtmAvgReturnPct":  1.91,
+                                 "mtmProfitablePct":  47.4,
+                                 "mtmBenchmarkPct":  1.64,
+                                 "mtmAlphaPct":  0.27
                              },
                     "buyCounterTrend":  {
                                             "openCount":  18,
-                                            "closedCount":  93,
+                                            "closedCount":  95,
                                             "wins":  0,
-                                            "losses":  53,
+                                            "losses":  55,
                                             "expired":  2,
                                             "reversed":  38,
                                             "profitable":  24,
-                                            "winRatePct":  25.8,
-                                            "avgReturnPct":  -2.43,
+                                            "winRatePct":  25.3,
+                                            "avgReturnPct":  -2.53,
                                             "avgWinPct":  null,
-                                            "avgLossPct":  -5.75,
-                                            "mtmCount":  111,
-                                            "mtmAvgReturnPct":  -2.36,
-                                            "mtmProfitablePct":  25.2,
-                                            "mtmBenchmarkPct":  -1.86,
-                                            "mtmAlphaPct":  -0.5
+                                            "avgLossPct":  -5.8,
+                                            "mtmCount":  113,
+                                            "mtmAvgReturnPct":  -2.25,
+                                            "mtmProfitablePct":  27.4,
+                                            "mtmBenchmarkPct":  -1.56,
+                                            "mtmAlphaPct":  -0.69
                                         },
                     "buyEarly":  {
                                      "openCount":  0,
@@ -76,46 +76,46 @@
                                  }
                 },
     "earlyWatch":  {
-                       "pending":  3,
+                       "pending":  2,
                        "triggered":  0,
-                       "notTriggered":  10
+                       "notTriggered":  11
                    },
     "byPhase":  [
                     {
                         "phase":  "markup_confirmed",
                         "direction":  "buy",
-                        "closedCount":  35,
-                        "winRatePct":  17.1,
-                        "avgReturnPct":  -3.64,
+                        "closedCount":  37,
+                        "winRatePct":  16.2,
+                        "avgReturnPct":  -3.84,
                         "mtmCount":  41,
-                        "mtmAlphaPct":  -0.51
+                        "mtmAlphaPct":  -0.74
                     },
                     {
                         "phase":  "accumulation_setup",
                         "direction":  "buy",
-                        "closedCount":  77,
-                        "winRatePct":  22.1,
-                        "avgReturnPct":  -2.74,
-                        "mtmCount":  91,
-                        "mtmAlphaPct":  -0.76
+                        "closedCount":  78,
+                        "winRatePct":  21.8,
+                        "avgReturnPct":  -2.78,
+                        "mtmCount":  93,
+                        "mtmAlphaPct":  -0.88
                     },
                     {
                         "phase":  "watch_range",
                         "direction":  "buy",
-                        "closedCount":  16,
-                        "winRatePct":  43.8,
-                        "avgReturnPct":  -0.95,
+                        "closedCount":  17,
+                        "winRatePct":  41.2,
+                        "avgReturnPct":  -1.37,
                         "mtmCount":  20,
-                        "mtmAlphaPct":  0.66
+                        "mtmAlphaPct":  0.2
                     },
                     {
                         "phase":  "markdown_confirmed",
                         "direction":  "sell",
-                        "closedCount":  55,
-                        "winRatePct":  40,
-                        "avgReturnPct":  0.13,
-                        "mtmCount":  82,
-                        "mtmAlphaPct":  -0.58
+                        "closedCount":  56,
+                        "winRatePct":  41.1,
+                        "avgReturnPct":  0.28,
+                        "mtmCount":  83,
+                        "mtmAlphaPct":  -0.34
                     },
                     {
                         "phase":  "distribution_setup",
@@ -124,16 +124,16 @@
                         "winRatePct":  25.9,
                         "avgReturnPct":  0.32,
                         "mtmCount":  43,
-                        "mtmAlphaPct":  1.32
+                        "mtmAlphaPct":  1.29
                     },
                     {
                         "phase":  "watch_top",
                         "direction":  "sell",
-                        "closedCount":  13,
-                        "winRatePct":  46.2,
-                        "avgReturnPct":  2.12,
+                        "closedCount":  14,
+                        "winRatePct":  50,
+                        "avgReturnPct":  3.82,
                         "mtmCount":  26,
-                        "mtmAlphaPct":  -0.17
+                        "mtmAlphaPct":  0.5
                     }
                 ],
     "byFactor":  {
@@ -141,11 +141,11 @@
                                            {
                                                "value":  "buy_confirmed",
                                                "direction":  "buy",
-                                               "closedCount":  34,
-                                               "winRatePct":  17.6,
-                                               "avgReturnPct":  -3.51,
+                                               "closedCount":  36,
+                                               "winRatePct":  16.7,
+                                               "avgReturnPct":  -3.72,
                                                "mtmCount":  39,
-                                               "mtmAlphaPct":  -0.37
+                                               "mtmAlphaPct":  -0.58
                                            },
                                            {
                                                "value":  "buy_watch",
@@ -154,72 +154,72 @@
                                                "winRatePct":  23.1,
                                                "avgReturnPct":  -3.07,
                                                "mtmCount":  40,
-                                               "mtmAlphaPct":  -1.18
+                                               "mtmAlphaPct":  -1.22
                                            },
                                            {
                                                "value":  "sell_confirmed",
                                                "direction":  "sell",
-                                               "closedCount":  55,
-                                               "winRatePct":  40,
-                                               "avgReturnPct":  0.13,
-                                               "mtmCount":  82,
-                                               "mtmAlphaPct":  -0.58
+                                               "closedCount":  56,
+                                               "winRatePct":  41.1,
+                                               "avgReturnPct":  0.28,
+                                               "mtmCount":  83,
+                                               "mtmAlphaPct":  -0.34
                                            },
                                            {
                                                "value":  "sell_watch",
                                                "direction":  "sell",
-                                               "closedCount":  40,
-                                               "winRatePct":  32.5,
-                                               "avgReturnPct":  0.91,
+                                               "closedCount":  41,
+                                               "winRatePct":  34.1,
+                                               "avgReturnPct":  1.51,
                                                "mtmCount":  69,
-                                               "mtmAlphaPct":  0.76
+                                               "mtmAlphaPct":  0.99
                                            },
                                            {
                                                "value":  "buy_counter_trend",
                                                "direction":  "buy",
-                                               "closedCount":  55,
-                                               "winRatePct":  27.3,
-                                               "avgReturnPct":  -2.09,
-                                               "mtmCount":  73,
-                                               "mtmAlphaPct":  -0.2
+                                               "closedCount":  57,
+                                               "winRatePct":  26.3,
+                                               "avgReturnPct":  -2.26,
+                                               "mtmCount":  75,
+                                               "mtmAlphaPct":  -0.5
                                            }
                                        ],
                      "stageAtEntry":  [
                                           {
                                               "value":  "stage2",
                                               "direction":  "buy",
-                                              "closedCount":  22,
-                                              "winRatePct":  27.3,
-                                              "avgReturnPct":  -2.64,
+                                              "closedCount":  23,
+                                              "winRatePct":  26.1,
+                                              "avgReturnPct":  -2.82,
                                               "mtmCount":  25,
-                                              "mtmAlphaPct":  -0.06
+                                              "mtmAlphaPct":  -0.5
                                           },
                                           {
                                               "value":  "neutral",
                                               "direction":  "buy",
-                                              "closedCount":  28,
-                                              "winRatePct":  21.4,
-                                              "avgReturnPct":  -3.19,
+                                              "closedCount":  29,
+                                              "winRatePct":  20.7,
+                                              "avgReturnPct":  -3.35,
                                               "mtmCount":  33,
-                                              "mtmAlphaPct":  -0.42
+                                              "mtmAlphaPct":  -0.48
                                           },
                                           {
                                               "value":  "stage4",
                                               "direction":  "buy",
-                                              "closedCount":  78,
-                                              "winRatePct":  23.1,
-                                              "avgReturnPct":  -2.64,
-                                              "mtmCount":  94,
-                                              "mtmAlphaPct":  -0.65
+                                              "closedCount":  80,
+                                              "winRatePct":  22.5,
+                                              "avgReturnPct":  -2.75,
+                                              "mtmCount":  96,
+                                              "mtmAlphaPct":  -0.83
                                           },
                                           {
                                               "value":  "stage4",
                                               "direction":  "sell",
-                                              "closedCount":  62,
-                                              "winRatePct":  35.5,
-                                              "avgReturnPct":  -0.32,
-                                              "mtmCount":  100,
-                                              "mtmAlphaPct":  -0.37
+                                              "closedCount":  64,
+                                              "winRatePct":  37.5,
+                                              "avgReturnPct":  0.22,
+                                              "mtmCount":  101,
+                                              "mtmAlphaPct":  -0.18
                                           },
                                           {
                                               "value":  "stage2",
@@ -228,7 +228,7 @@
                                               "winRatePct":  35.3,
                                               "avgReturnPct":  1.44,
                                               "mtmCount":  23,
-                                              "mtmAlphaPct":  0.45
+                                              "mtmAlphaPct":  0.77
                                           },
                                           {
                                               "value":  "neutral",
@@ -237,7 +237,7 @@
                                               "winRatePct":  43.8,
                                               "avgReturnPct":  2.42,
                                               "mtmCount":  28,
-                                              "mtmAlphaPct":  1.12
+                                              "mtmAlphaPct":  1.42
                                           }
                                       ],
                      "marketRegimeAtEntry":  [
@@ -248,7 +248,7 @@
                                                      "winRatePct":  22.4,
                                                      "avgReturnPct":  -2.77,
                                                      "mtmCount":  69,
-                                                     "mtmAlphaPct":  -0.69
+                                                     "mtmAlphaPct":  -0.71
                                                  },
                                                  {
                                                      "value":  "neutral",
@@ -262,31 +262,31 @@
                                                  {
                                                      "value":  "bearish",
                                                      "direction":  "buy",
-                                                     "closedCount":  61,
-                                                     "winRatePct":  24.6,
-                                                     "avgReturnPct":  -2.75,
-                                                     "mtmCount":  83,
-                                                     "mtmAlphaPct":  -0.34
+                                                     "closedCount":  65,
+                                                     "winRatePct":  23.1,
+                                                     "avgReturnPct":  -3.02,
+                                                     "mtmCount":  85,
+                                                     "mtmAlphaPct":  -0.69
                                                  },
                                                  {
                                                      "value":  "bearish",
                                                      "direction":  "sell",
-                                                     "closedCount":  44,
-                                                     "winRatePct":  29.5,
-                                                     "avgReturnPct":  -0.53,
-                                                     "mtmCount":  97,
-                                                     "mtmAlphaPct":  0.31
+                                                     "closedCount":  46,
+                                                     "winRatePct":  32.6,
+                                                     "avgReturnPct":  0.24,
+                                                     "mtmCount":  98,
+                                                     "mtmAlphaPct":  0.66
                                                  }
                                              ],
                      "sectorTierAtEntry":  [
                                                {
                                                    "value":  null,
                                                    "direction":  "buy",
-                                                   "closedCount":  50,
-                                                   "winRatePct":  18,
-                                                   "avgReturnPct":  -3.78,
+                                                   "closedCount":  51,
+                                                   "winRatePct":  17.6,
+                                                   "avgReturnPct":  -3.87,
                                                    "mtmCount":  52,
-                                                   "mtmAlphaPct":  -0.99
+                                                   "mtmAlphaPct":  -1.03
                                                },
                                                {
                                                    "value":  null,
@@ -294,8 +294,8 @@
                                                    "closedCount":  35,
                                                    "winRatePct":  51.4,
                                                    "avgReturnPct":  2.94,
-                                                   "mtmCount":  38,
-                                                   "mtmAlphaPct":  -0.09
+                                                   "mtmCount":  39,
+                                                   "mtmAlphaPct":  0.08
                                                },
                                                {
                                                    "value":  "manh",
@@ -309,29 +309,29 @@
                                                {
                                                    "value":  "yeu",
                                                    "direction":  "buy",
-                                                   "closedCount":  64,
-                                                   "winRatePct":  21.9,
-                                                   "avgReturnPct":  -2.82,
-                                                   "mtmCount":  83,
-                                                   "mtmAlphaPct":  -0.7
+                                                   "closedCount":  66,
+                                                   "winRatePct":  21.2,
+                                                   "avgReturnPct":  -2.95,
+                                                   "mtmCount":  85,
+                                                   "mtmAlphaPct":  -0.97
                                                },
                                                {
                                                    "value":  "yeu",
                                                    "direction":  "sell",
-                                                   "closedCount":  52,
-                                                   "winRatePct":  30.8,
-                                                   "avgReturnPct":  -0.73,
+                                                   "closedCount":  54,
+                                                   "winRatePct":  33.3,
+                                                   "avgReturnPct":  -0.06,
                                                    "mtmCount":  97,
-                                                   "mtmAlphaPct":  0.31
+                                                   "mtmAlphaPct":  0.46
                                                },
                                                {
                                                    "value":  "trung_binh",
                                                    "direction":  "buy",
-                                                   "closedCount":  11,
-                                                   "winRatePct":  54.5,
-                                                   "avgReturnPct":  1.72,
+                                                   "closedCount":  12,
+                                                   "winRatePct":  50,
+                                                   "avgReturnPct":  1.02,
                                                    "mtmCount":  14,
-                                                   "mtmAlphaPct":  2.17
+                                                   "mtmAlphaPct":  1.77
                                                },
                                                {
                                                    "value":  "trung_binh",
@@ -340,7 +340,7 @@
                                                    "winRatePct":  0,
                                                    "avgReturnPct":  -4.69,
                                                    "mtmCount":  7,
-                                                   "mtmAlphaPct":  -2.17
+                                                   "mtmAlphaPct":  -0.65
                                                },
                                                {
                                                    "value":  "manh",
@@ -349,49 +349,167 @@
                                                    "winRatePct":  20,
                                                    "avgReturnPct":  -1.53,
                                                    "mtmCount":  9,
-                                                   "mtmAlphaPct":  -0.79
+                                                   "mtmAlphaPct":  -0.29
                                                }
                                            ]
                  },
     "recentClosed":  [
                          {
-                             "id":  "DSE_2026-10-20_markdown_confirmed",
-                             "symbol":  "DSE",
-                             "name":  "DNSE JSC",
-                             "sector":  "Chứng khoán",
+                             "id":  "BCM_2026-10-06_watch_top",
+                             "symbol":  "BCM",
+                             "name":  "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex",
+                             "sector":  "BĐS KCN",
                              "direction":  "sell",
-                             "signalAtEntry":  "sell_confirmed",
-                             "phase":  "markdown_confirmed",
-                             "triggerDate":  "2026-10-20",
-                             "entryDate":  "2026-10-20",
-                             "entryPrice":  19.2,
-                             "badLevel":  21.94,
-                             "goodLevel":  19.05,
-                             "scoreAtEntry":  100,
+                             "signalAtEntry":  "sell_watch",
+                             "phase":  "watch_top",
+                             "triggerDate":  "2026-10-06",
+                             "entryDate":  "2026-10-27",
+                             "entryPrice":  40.55,
+                             "badLevel":  44.24,
+                             "goodLevel":  30.05,
+                             "scoreAtEntry":  60,
                              "marketRegimeAtEntry":  "bearish",
                              "stageAtEntry":  "stage4",
-                             "rsAtEntry":  -6.83,
-                             "rawScoreAtEntry":  90,
-                             "volRatioAtEntry":  2.41,
-                             "supportAtEntry":  21.3,
-                             "resistanceAtEntry":  23.55,
-                             "rewardPctAtEntry":  0.8,
+                             "rsAtEntry":  3.29,
+                             "rawScoreAtEntry":  40,
+                             "volRatioAtEntry":  1.19,
+                             "supportAtEntry":  36.5,
+                             "resistanceAtEntry":  42.95,
+                             "rewardPctAtEntry":  25.9,
                              "riskRewardAtEntry":  null,
+                             "extensionPctAtEntry":  null,
+                             "chaseWarningAtEntry":  false,
+                             "sessionsSinceTrigger":  15,
+                             "sectorTierAtEntry":  "yeu",
+                             "sectorScoreAtEntry":  -31.7,
+                             "sectorAvgRsAtEntry":  3.29,
+                             "breadthStage2Pct":  20.8,
+                             "breadthStage4Pct":  60,
+                             "vnCloseAtEntry":  1761.87,
+                             "vnMa50AtEntry":  1771.55,
+                             "status":  "hit_target",
+                             "resolvedDate":  "2026-12-09",
+                             "resolvedPrice":  30.05,
+                             "actualReturnPct":  25.89,
+                             "sessionsToResolve":  30
+                         },
+                         {
+                             "id":  "TCH_2026-11-04_markup_confirmed",
+                             "symbol":  "TCH",
+                             "name":  "T.chính Hoàng Huy",
+                             "sector":  "BĐS",
+                             "direction":  "buy",
+                             "signalAtEntry":  "buy_confirmed",
+                             "phase":  "markup_confirmed",
+                             "triggerDate":  "2026-11-04",
+                             "entryDate":  "2026-11-04",
+                             "entryPrice":  12.75,
+                             "badLevel":  11.74,
+                             "goodLevel":  14.05,
+                             "scoreAtEntry":  73,
+                             "marketRegimeAtEntry":  "bearish",
+                             "stageAtEntry":  "neutral",
+                             "rsAtEntry":  18.67,
+                             "rawScoreAtEntry":  90,
+                             "volRatioAtEntry":  3.03,
+                             "supportAtEntry":  10.15,
+                             "resistanceAtEntry":  12.1,
+                             "rewardPctAtEntry":  10.2,
+                             "riskRewardAtEntry":  1.3,
                              "extensionPctAtEntry":  null,
                              "chaseWarningAtEntry":  false,
                              "sessionsSinceTrigger":  0,
                              "sectorTierAtEntry":  "yeu",
-                             "sectorScoreAtEntry":  -53.5,
-                             "sectorAvgRsAtEntry":  1.49,
+                             "sectorScoreAtEntry":  -28.2,
+                             "sectorAvgRsAtEntry":  6.24,
                              "breadthStage2Pct":  19.2,
-                             "breadthStage4Pct":  68.3,
-                             "vnCloseAtEntry":  1691.97,
-                             "vnMa50AtEntry":  1773.12,
-                             "status":  "hit_target",
-                             "resolvedDate":  "2026-12-08",
-                             "resolvedPrice":  19.05,
-                             "actualReturnPct":  0.78,
-                             "sessionsToResolve":  34
+                             "breadthStage4Pct":  58.3,
+                             "vnCloseAtEntry":  1733.02,
+                             "vnMa50AtEntry":  1771.34,
+                             "status":  "hit_stop",
+                             "resolvedDate":  "2026-12-09",
+                             "resolvedPrice":  11.74,
+                             "actualReturnPct":  -7.92,
+                             "sessionsToResolve":  24
+                         },
+                         {
+                             "id":  "FRT_2026-12-04_markup_confirmed",
+                             "symbol":  "FRT",
+                             "name":  "Bán lẻ KTS FPT",
+                             "sector":  "Bán lẻ công nghệ",
+                             "direction":  "buy",
+                             "signalAtEntry":  "buy_confirmed",
+                             "phase":  "markup_confirmed",
+                             "triggerDate":  "2026-12-04",
+                             "entryDate":  "2026-12-04",
+                             "entryPrice":  160.9,
+                             "badLevel":  150.16,
+                             "goodLevel":  180.3,
+                             "scoreAtEntry":  93,
+                             "marketRegimeAtEntry":  "bearish",
+                             "stageAtEntry":  "stage2",
+                             "rsAtEntry":  17.18,
+                             "rawScoreAtEntry":  90,
+                             "volRatioAtEntry":  3.31,
+                             "supportAtEntry":  129.3,
+                             "resistanceAtEntry":  154.8,
+                             "rewardPctAtEntry":  12.1,
+                             "riskRewardAtEntry":  1.8,
+                             "extensionPctAtEntry":  null,
+                             "chaseWarningAtEntry":  false,
+                             "sessionsSinceTrigger":  0,
+                             "sectorTierAtEntry":  "trung_binh",
+                             "sectorScoreAtEntry":  -4.4,
+                             "sectorAvgRsAtEntry":  5.58,
+                             "breadthStage2Pct":  9.2,
+                             "breadthStage4Pct":  78.3,
+                             "vnCloseAtEntry":  1659.55,
+                             "vnMa50AtEntry":  1722.75,
+                             "status":  "hit_stop",
+                             "resolvedDate":  "2026-12-09",
+                             "resolvedPrice":  150.16,
+                             "actualReturnPct":  -6.67,
+                             "sessionsToResolve":  3
+                         },
+                         {
+                             "id":  "FTS_2026-12-04_accumulation_setup",
+                             "symbol":  "FTS",
+                             "name":  "Chứng khoán FPT",
+                             "sector":  "Chứng khoán",
+                             "direction":  "buy",
+                             "signalAtEntry":  "buy_counter_trend",
+                             "phase":  "accumulation_setup",
+                             "triggerDate":  "2026-12-04",
+                             "entryDate":  "2026-12-04",
+                             "entryPrice":  17.45,
+                             "badLevel":  16.58,
+                             "goodLevel":  24.05,
+                             "scoreAtEntry":  26,
+                             "marketRegimeAtEntry":  "bearish",
+                             "stageAtEntry":  "stage4",
+                             "rsAtEntry":  -5.85,
+                             "rawScoreAtEntry":  64,
+                             "volRatioAtEntry":  0.74,
+                             "supportAtEntry":  17.25,
+                             "resistanceAtEntry":  20.65,
+                             "rewardPctAtEntry":  37.8,
+                             "riskRewardAtEntry":  7.6,
+                             "extensionPctAtEntry":  null,
+                             "chaseWarningAtEntry":  false,
+                             "sessionsSinceTrigger":  0,
+                             "sectorTierAtEntry":  "yeu",
+                             "sectorScoreAtEntry":  -44.2,
+                             "sectorAvgRsAtEntry":  -4.21,
+                             "breadthStage2Pct":  9.2,
+                             "breadthStage4Pct":  78.3,
+                             "vnCloseAtEntry":  1659.55,
+                             "vnMa50AtEntry":  1722.75,
+                             "status":  "hit_stop",
+                             "resolvedDate":  "2026-12-09",
+                             "resolvedPrice":  16.4,
+                             "actualReturnPct":  -6.02,
+                             "sessionsToResolve":  3,
+                             "exitRule":  "stop_breached_in_lock"
                          },
                          {
                              "id":  "NKG_2026-09-25_watch_range",
@@ -435,43 +553,43 @@
                              "reversedPrice":  10.6
                          },
                          {
-                             "id":  "TLG_2026-10-28_distribution_setup",
-                             "symbol":  "TLG",
-                             "name":  "Thiên Long Group",
-                             "sector":  "Hàng tiêu dùng",
+                             "id":  "DSE_2026-10-20_markdown_confirmed",
+                             "symbol":  "DSE",
+                             "name":  "DNSE JSC",
+                             "sector":  "Chứng khoán",
                              "direction":  "sell",
-                             "signalAtEntry":  "sell_watch",
-                             "phase":  "distribution_setup",
-                             "triggerDate":  "2026-10-28",
-                             "entryDate":  "2026-10-28",
-                             "entryPrice":  53,
-                             "badLevel":  56.96,
-                             "goodLevel":  37.1,
-                             "scoreAtEntry":  69,
+                             "signalAtEntry":  "sell_confirmed",
+                             "phase":  "markdown_confirmed",
+                             "triggerDate":  "2026-10-20",
+                             "entryDate":  "2026-10-20",
+                             "entryPrice":  19.2,
+                             "badLevel":  21.94,
+                             "goodLevel":  19.05,
+                             "scoreAtEntry":  100,
                              "marketRegimeAtEntry":  "bearish",
-                             "stageAtEntry":  "stage2",
-                             "rsAtEntry":  0.30,
-                             "rawScoreAtEntry":  69,
-                             "volRatioAtEntry":  2.09,
-                             "supportAtEntry":  46.2,
-                             "resistanceAtEntry":  55.3,
-                             "rewardPctAtEntry":  30.0,
+                             "stageAtEntry":  "stage4",
+                             "rsAtEntry":  -6.83,
+                             "rawScoreAtEntry":  90,
+                             "volRatioAtEntry":  2.41,
+                             "supportAtEntry":  21.3,
+                             "resistanceAtEntry":  23.55,
+                             "rewardPctAtEntry":  0.8,
                              "riskRewardAtEntry":  null,
                              "extensionPctAtEntry":  null,
                              "chaseWarningAtEntry":  false,
                              "sessionsSinceTrigger":  0,
-                             "sectorTierAtEntry":  "manh",
-                             "sectorScoreAtEntry":  10.3,
-                             "sectorAvgRsAtEntry":  0.3,
-                             "breadthStage2Pct":  21.7,
-                             "breadthStage4Pct":  60,
-                             "vnCloseAtEntry":  1766.65,
-                             "vnMa50AtEntry":  1772.30,
-                             "status":  "hit_stop",
+                             "sectorTierAtEntry":  "yeu",
+                             "sectorScoreAtEntry":  -53.5,
+                             "sectorAvgRsAtEntry":  1.49,
+                             "breadthStage2Pct":  19.2,
+                             "breadthStage4Pct":  68.3,
+                             "vnCloseAtEntry":  1691.97,
+                             "vnMa50AtEntry":  1773.12,
+                             "status":  "hit_target",
                              "resolvedDate":  "2026-12-08",
-                             "resolvedPrice":  56.96,
-                             "actualReturnPct":  -7.47,
-                             "sessionsToResolve":  28
+                             "resolvedPrice":  19.05,
+                             "actualReturnPct":  0.78,
+                             "sessionsToResolve":  34
                          },
                          {
                              "id":  "PC1_2026-12-07_distribution_setup",
@@ -513,6 +631,45 @@
                              "sessionsToResolve":  1,
                              "reversedOn":  "2026-12-08",
                              "reversedPrice":  17.2
+                         },
+                         {
+                             "id":  "TLG_2026-10-28_distribution_setup",
+                             "symbol":  "TLG",
+                             "name":  "Thiên Long Group",
+                             "sector":  "Hàng tiêu dùng",
+                             "direction":  "sell",
+                             "signalAtEntry":  "sell_watch",
+                             "phase":  "distribution_setup",
+                             "triggerDate":  "2026-10-28",
+                             "entryDate":  "2026-10-28",
+                             "entryPrice":  53,
+                             "badLevel":  56.96,
+                             "goodLevel":  37.1,
+                             "scoreAtEntry":  69,
+                             "marketRegimeAtEntry":  "bearish",
+                             "stageAtEntry":  "stage2",
+                             "rsAtEntry":  0.30,
+                             "rawScoreAtEntry":  69,
+                             "volRatioAtEntry":  2.09,
+                             "supportAtEntry":  46.2,
+                             "resistanceAtEntry":  55.3,
+                             "rewardPctAtEntry":  30.0,
+                             "riskRewardAtEntry":  null,
+                             "extensionPctAtEntry":  null,
+                             "chaseWarningAtEntry":  false,
+                             "sessionsSinceTrigger":  0,
+                             "sectorTierAtEntry":  "manh",
+                             "sectorScoreAtEntry":  10.3,
+                             "sectorAvgRsAtEntry":  0.3,
+                             "breadthStage2Pct":  21.7,
+                             "breadthStage4Pct":  60,
+                             "vnCloseAtEntry":  1766.65,
+                             "vnMa50AtEntry":  1772.30,
+                             "status":  "hit_stop",
+                             "resolvedDate":  "2026-12-08",
+                             "resolvedPrice":  56.96,
+                             "actualReturnPct":  -7.47,
+                             "sessionsToResolve":  28
                          },
                          {
                              "id":  "HPG_2026-10-09_accumulation_setup",
@@ -790,167 +947,63 @@
                              "resolvedPrice":  8.66,
                              "actualReturnPct":  -9.03,
                              "sessionsToResolve":  27
-                         },
-                         {
-                             "id":  "BSR_2026-09-15_watch_top",
-                             "symbol":  "BSR",
-                             "name":  "Tổng Công ty Lọc hóa dầu Việt Nam",
-                             "sector":  "Dầu khí",
-                             "direction":  "sell",
-                             "signalAtEntry":  "sell_watch",
-                             "phase":  "watch_top",
-                             "triggerDate":  "2026-09-15",
-                             "entryDate":  "2026-10-06",
-                             "entryPrice":  31.1,
-                             "badLevel":  32.66,
-                             "goodLevel":  21.95,
-                             "scoreAtEntry":  22,
-                             "marketRegimeAtEntry":  "neutral",
-                             "stageAtEntry":  "stage2",
-                             "rsAtEntry":  19.08,
-                             "rawScoreAtEntry":  40,
-                             "volRatioAtEntry":  0.71,
-                             "supportAtEntry":  26.2,
-                             "resistanceAtEntry":  30.45,
-                             "rewardPctAtEntry":  29.4,
-                             "riskRewardAtEntry":  null,
-                             "extensionPctAtEntry":  null,
-                             "chaseWarningAtEntry":  false,
-                             "sessionsSinceTrigger":  15,
-                             "sectorTierAtEntry":  "manh",
-                             "sectorScoreAtEntry":  23.9,
-                             "sectorAvgRsAtEntry":  23.87,
-                             "breadthStage2Pct":  21.7,
-                             "breadthStage4Pct":  65,
-                             "vnCloseAtEntry":  1759.08,
-                             "vnMa50AtEntry":  1775.98,
-                             "status":  "expired_neutral",
-                             "resolvedDate":  "2026-12-02",
-                             "resolvedPrice":  23.45,
-                             "actualReturnPct":  24.60,
-                             "sessionsToResolve":  40
-                         },
-                         {
-                             "id":  "TCB_2026-11-26_markdown_confirmed",
-                             "symbol":  "TCB",
-                             "name":  "Techcombank",
-                             "sector":  "Bank",
-                             "direction":  "sell",
-                             "signalAtEntry":  "sell_confirmed",
-                             "phase":  "markdown_confirmed",
-                             "triggerDate":  "2026-11-26",
-                             "entryDate":  "2026-11-30",
-                             "entryPrice":  20.35,
-                             "badLevel":  21.37,
-                             "goodLevel":  18.27,
-                             "scoreAtEntry":  100,
-                             "marketRegimeAtEntry":  "bearish",
-                             "stageAtEntry":  "stage4",
-                             "rsAtEntry":  -0.68,
-                             "rawScoreAtEntry":  95,
-                             "volRatioAtEntry":  0.8,
-                             "supportAtEntry":  20.6,
-                             "resistanceAtEntry":  22.93,
-                             "rewardPctAtEntry":  10.2,
-                             "riskRewardAtEntry":  null,
-                             "extensionPctAtEntry":  null,
-                             "chaseWarningAtEntry":  false,
-                             "sessionsSinceTrigger":  2,
-                             "sectorTierAtEntry":  "yeu",
-                             "sectorScoreAtEntry":  -36.8,
-                             "sectorAvgRsAtEntry":  1.92,
-                             "breadthStage2Pct":  7.5,
-                             "breadthStage4Pct":  79.2,
-                             "vnCloseAtEntry":  1652.64,
-                             "vnMa50AtEntry":  1733.51,
-                             "status":  "hit_stop",
-                             "resolvedDate":  "2026-12-01",
-                             "resolvedPrice":  21.37,
-                             "actualReturnPct":  -5.01,
-                             "sessionsToResolve":  1
-                         },
-                         {
-                             "id":  "REE_2026-10-16_watch_range",
-                             "symbol":  "REE",
-                             "name":  "CTCP Cơ điện lạnh",
-                             "sector":  "Điện - Năng lượng",
-                             "direction":  "buy",
-                             "signalAtEntry":  "buy_counter_trend",
-                             "phase":  "watch_range",
-                             "triggerDate":  "2026-10-16",
-                             "entryDate":  "2026-11-06",
-                             "entryPrice":  47.1,
-                             "badLevel":  41.22,
-                             "goodLevel":  54.9,
-                             "scoreAtEntry":  33,
-                             "marketRegimeAtEntry":  "bearish",
-                             "stageAtEntry":  "neutral",
-                             "rsAtEntry":  5.34,
-                             "rawScoreAtEntry":  40,
-                             "volRatioAtEntry":  2.88,
-                             "supportAtEntry":  42.5,
-                             "resistanceAtEntry":  48.7,
-                             "rewardPctAtEntry":  16.6,
-                             "riskRewardAtEntry":  1.3,
-                             "extensionPctAtEntry":  null,
-                             "chaseWarningAtEntry":  false,
-                             "sessionsSinceTrigger":  15,
-                             "sectorTierAtEntry":  "yeu",
-                             "sectorScoreAtEntry":  -18,
-                             "sectorAvgRsAtEntry":  -0.89,
-                             "breadthStage2Pct":  13.3,
-                             "breadthStage4Pct":  60.8,
-                             "vnCloseAtEntry":  1725.36,
-                             "vnMa50AtEntry":  1769.06,
-                             "status":  "reversed",
-                             "resolvedDate":  "2026-12-01",
-                             "resolvedPrice":  43.95,
-                             "actualReturnPct":  -6.69,
-                             "sessionsToResolve":  16,
-                             "reversedOn":  "2026-12-01",
-                             "reversedPrice":  43.95
-                         },
-                         {
-                             "id":  "MSB_2026-11-13_markup_confirmed",
-                             "symbol":  "MSB",
-                             "name":  "Ngân hàng MSB",
-                             "sector":  "Bank",
-                             "direction":  "buy",
-                             "signalAtEntry":  "buy_confirmed",
-                             "phase":  "markup_confirmed",
-                             "triggerDate":  "2026-11-13",
-                             "entryDate":  "2026-11-13",
-                             "entryPrice":  16.4,
-                             "badLevel":  15.13,
-                             "goodLevel":  18.15,
-                             "scoreAtEntry":  88,
-                             "marketRegimeAtEntry":  "bearish",
-                             "stageAtEntry":  "stage2",
-                             "rsAtEntry":  9.11,
-                             "rawScoreAtEntry":  85,
-                             "volRatioAtEntry":  1.63,
-                             "supportAtEntry":  13.05,
-                             "resistanceAtEntry":  15.6,
-                             "rewardPctAtEntry":  10.7,
-                             "riskRewardAtEntry":  1.4,
-                             "extensionPctAtEntry":  null,
-                             "chaseWarningAtEntry":  false,
-                             "sessionsSinceTrigger":  0,
-                             "sectorTierAtEntry":  "yeu",
-                             "sectorScoreAtEntry":  -29.4,
-                             "sectorAvgRsAtEntry":  -5.18,
-                             "breadthStage2Pct":  12.5,
-                             "breadthStage4Pct":  67.5,
-                             "vnCloseAtEntry":  1734.93,
-                             "vnMa50AtEntry":  1759.23,
-                             "status":  "hit_stop",
-                             "resolvedDate":  "2026-11-30",
-                             "resolvedPrice":  15.13,
-                             "actualReturnPct":  -7.74,
-                             "sessionsToResolve":  10
                          }
                      ],
     "openPositions":  [
+                          {
+                              "symbol":  "PHR",
+                              "name":  "Cao su Phước Hòa",
+                              "sector":  "Cao su",
+                              "direction":  "buy",
+                              "signalAtEntry":  "buy_counter_trend",
+                              "counterTrend":  true,
+                              "phase":  "accumulation_setup",
+                              "triggerDate":  "2026-12-09",
+                              "entryDate":  "2026-12-09",
+                              "entryPrice":  28.2,
+                              "badLevel":  26.79,
+                              "goodLevel":  39.25,
+                              "latestPrice":  28.2,
+                              "unrealizedPct":  0,
+                              "pctToBad":  5.00,
+                              "pctToGood":  39.18
+                          },
+                          {
+                              "symbol":  "DIG",
+                              "name":  "TCT ĐTPT Xây dựng",
+                              "sector":  "BĐS",
+                              "direction":  "buy",
+                              "signalAtEntry":  "buy_counter_trend",
+                              "counterTrend":  true,
+                              "phase":  "accumulation_setup",
+                              "triggerDate":  "2026-12-09",
+                              "entryDate":  "2026-12-09",
+                              "entryPrice":  9.2,
+                              "badLevel":  8.74,
+                              "goodLevel":  12.38,
+                              "latestPrice":  9.2,
+                              "unrealizedPct":  0,
+                              "pctToBad":  5.00,
+                              "pctToGood":  34.57
+                          },
+                          {
+                              "symbol":  "VHC",
+                              "name":  "CTCP Vĩnh Hoàn",
+                              "sector":  "Thủy sản",
+                              "direction":  "sell",
+                              "signalAtEntry":  "sell_confirmed",
+                              "counterTrend":  false,
+                              "phase":  "markdown_confirmed",
+                              "triggerDate":  "2026-12-07",
+                              "entryDate":  "2026-12-09",
+                              "entryPrice":  45.05,
+                              "badLevel":  48.92,
+                              "goodLevel":  41.3,
+                              "latestPrice":  45.05,
+                              "unrealizedPct":  0,
+                              "pctToBad":  8.59,
+                              "pctToGood":  8.32
+                          },
                           {
                               "symbol":  "LPB",
                               "name":  "Ngân hàng Lộc Phát",
@@ -964,10 +1017,10 @@
                               "entryPrice":  33,
                               "badLevel":  31.35,
                               "goodLevel":  45.5,
-                              "latestPrice":  33,
-                              "unrealizedPct":  0,
-                              "pctToBad":  5.00,
-                              "pctToGood":  37.88
+                              "latestPrice":  33.9,
+                              "unrealizedPct":  2.73,
+                              "pctToBad":  7.52,
+                              "pctToGood":  34.22
                           },
                           {
                               "symbol":  "PC1",
@@ -982,10 +1035,10 @@
                               "entryPrice":  17.2,
                               "badLevel":  16.34,
                               "goodLevel":  18.47,
-                              "latestPrice":  17.2,
-                              "unrealizedPct":  0,
-                              "pctToBad":  5.00,
-                              "pctToGood":  7.38
+                              "latestPrice":  17.3,
+                              "unrealizedPct":  0.58,
+                              "pctToBad":  5.55,
+                              "pctToGood":  6.76
                           },
                           {
                               "symbol":  "SSI",
@@ -1000,10 +1053,10 @@
                               "entryPrice":  18.05,
                               "badLevel":  19.06,
                               "goodLevel":  15.25,
-                              "latestPrice":  18.05,
-                              "unrealizedPct":  0,
-                              "pctToBad":  5.60,
-                              "pctToGood":  15.51
+                              "latestPrice":  18.7,
+                              "unrealizedPct":  -3.60,
+                              "pctToBad":  1.93,
+                              "pctToGood":  18.45
                           },
                           {
                               "symbol":  "NKG",
@@ -1018,10 +1071,10 @@
                               "entryPrice":  10.6,
                               "badLevel":  11.48,
                               "goodLevel":  9.50,
-                              "latestPrice":  10.6,
-                              "unrealizedPct":  0,
-                              "pctToBad":  8.30,
-                              "pctToGood":  10.38
+                              "latestPrice":  10.65,
+                              "unrealizedPct":  -0.47,
+                              "pctToBad":  7.79,
+                              "pctToGood":  10.80
                           },
                           {
                               "symbol":  "HDB",
@@ -1036,10 +1089,10 @@
                               "entryPrice":  20.85,
                               "badLevel":  19.81,
                               "goodLevel":  26.06,
-                              "latestPrice":  20.6,
-                              "unrealizedPct":  -1.20,
-                              "pctToBad":  3.83,
-                              "pctToGood":  26.50
+                              "latestPrice":  20.4,
+                              "unrealizedPct":  -2.16,
+                              "pctToBad":  2.89,
+                              "pctToGood":  27.75
                           },
                           {
                               "symbol":  "NLG",
@@ -1054,10 +1107,10 @@
                               "entryPrice":  20.75,
                               "badLevel":  19.71,
                               "goodLevel":  29.0,
-                              "latestPrice":  20.5,
-                              "unrealizedPct":  -1.20,
-                              "pctToBad":  3.85,
-                              "pctToGood":  41.46
+                              "latestPrice":  20.4,
+                              "unrealizedPct":  -1.69,
+                              "pctToBad":  3.38,
+                              "pctToGood":  42.16
                           },
                           {
                               "symbol":  "HII",
@@ -1072,10 +1125,10 @@
                               "entryPrice":  7.25,
                               "badLevel":  8.54,
                               "goodLevel":  6.83,
-                              "latestPrice":  7.15,
-                              "unrealizedPct":  1.38,
-                              "pctToBad":  19.44,
-                              "pctToGood":  4.48
+                              "latestPrice":  7.29,
+                              "unrealizedPct":  -0.55,
+                              "pctToBad":  17.15,
+                              "pctToGood":  6.31
                           },
                           {
                               "symbol":  "DPG",
@@ -1090,28 +1143,10 @@
                               "entryPrice":  29.5,
                               "badLevel":  26.92,
                               "goodLevel":  38.65,
-                              "latestPrice":  28.6,
-                              "unrealizedPct":  -3.05,
-                              "pctToBad":  5.87,
-                              "pctToGood":  35.14
-                          },
-                          {
-                              "symbol":  "FRT",
-                              "name":  "Bán lẻ KTS FPT",
-                              "sector":  "Bán lẻ công nghệ",
-                              "direction":  "buy",
-                              "signalAtEntry":  "buy_confirmed",
-                              "counterTrend":  false,
-                              "phase":  "markup_confirmed",
-                              "triggerDate":  "2026-12-04",
-                              "entryDate":  "2026-12-04",
-                              "entryPrice":  160.9,
-                              "badLevel":  150.16,
-                              "goodLevel":  180.3,
-                              "latestPrice":  153,
-                              "unrealizedPct":  -4.91,
-                              "pctToBad":  1.86,
-                              "pctToGood":  17.84
+                              "latestPrice":  28.7,
+                              "unrealizedPct":  -2.71,
+                              "pctToBad":  6.20,
+                              "pctToGood":  34.67
                           },
                           {
                               "symbol":  "ACB",
@@ -1144,28 +1179,10 @@
                               "entryPrice":  34.05,
                               "badLevel":  35.75,
                               "goodLevel":  28.55,
-                              "latestPrice":  34.45,
-                              "unrealizedPct":  -1.17,
-                              "pctToBad":  3.77,
-                              "pctToGood":  17.13
-                          },
-                          {
-                              "symbol":  "FTS",
-                              "name":  "Chứng khoán FPT",
-                              "sector":  "Chứng khoán",
-                              "direction":  "buy",
-                              "signalAtEntry":  "buy_counter_trend",
-                              "counterTrend":  true,
-                              "phase":  "accumulation_setup",
-                              "triggerDate":  "2026-12-04",
-                              "entryDate":  "2026-12-04",
-                              "entryPrice":  17.45,
-                              "badLevel":  16.58,
-                              "goodLevel":  24.05,
-                              "latestPrice":  16.5,
-                              "unrealizedPct":  -5.44,
-                              "pctToBad":  -0.48,
-                              "pctToGood":  45.76
+                              "latestPrice":  34.6,
+                              "unrealizedPct":  -1.62,
+                              "pctToBad":  3.32,
+                              "pctToGood":  17.49
                           },
                           {
                               "symbol":  "DXS",
@@ -1180,10 +1197,10 @@
                               "entryPrice":  4.33,
                               "badLevel":  4.69,
                               "goodLevel":  3.73,
-                              "latestPrice":  4.08,
-                              "unrealizedPct":  5.77,
-                              "pctToBad":  14.95,
-                              "pctToGood":  8.58
+                              "latestPrice":  4.15,
+                              "unrealizedPct":  4.16,
+                              "pctToBad":  13.01,
+                              "pctToGood":  10.12
                           },
                           {
                               "symbol":  "REE",
@@ -1198,10 +1215,10 @@
                               "entryPrice":  43.95,
                               "badLevel":  46.15,
                               "goodLevel":  40.3,
-                              "latestPrice":  43.3,
-                              "unrealizedPct":  1.48,
-                              "pctToBad":  6.58,
-                              "pctToGood":  6.93
+                              "latestPrice":  44.25,
+                              "unrealizedPct":  -0.68,
+                              "pctToBad":  4.29,
+                              "pctToGood":  8.93
                           },
                           {
                               "symbol":  "HCM",
@@ -1216,10 +1233,10 @@
                               "entryPrice":  22.75,
                               "badLevel":  21.61,
                               "goodLevel":  31.1,
-                              "latestPrice":  22.4,
-                              "unrealizedPct":  -1.54,
-                              "pctToBad":  3.53,
-                              "pctToGood":  38.84
+                              "latestPrice":  22.9,
+                              "unrealizedPct":  0.66,
+                              "pctToBad":  5.63,
+                              "pctToGood":  35.81
                           },
                           {
                               "symbol":  "VCB",
@@ -1234,10 +1251,10 @@
                               "entryPrice":  50.3,
                               "badLevel":  54.69,
                               "goodLevel":  44.8,
-                              "latestPrice":  47.7,
-                              "unrealizedPct":  5.17,
-                              "pctToBad":  14.65,
-                              "pctToGood":  6.08
+                              "latestPrice":  49.35,
+                              "unrealizedPct":  1.89,
+                              "pctToBad":  10.82,
+                              "pctToGood":  9.22
                           },
                           {
                               "symbol":  "SBT",
@@ -1252,10 +1269,10 @@
                               "entryPrice":  21.35,
                               "badLevel":  24.87,
                               "goodLevel":  16.85,
-                              "latestPrice":  21.55,
-                              "unrealizedPct":  -0.94,
-                              "pctToBad":  15.41,
-                              "pctToGood":  21.81
+                              "latestPrice":  21.6,
+                              "unrealizedPct":  -1.17,
+                              "pctToBad":  15.14,
+                              "pctToGood":  21.99
                           },
                           {
                               "symbol":  "GVR",
@@ -1270,10 +1287,10 @@
                               "entryPrice":  29.1,
                               "badLevel":  30.56,
                               "goodLevel":  23.05,
-                              "latestPrice":  29.2,
-                              "unrealizedPct":  -0.34,
-                              "pctToBad":  4.66,
-                              "pctToGood":  21.06
+                              "latestPrice":  29.3,
+                              "unrealizedPct":  -0.69,
+                              "pctToBad":  4.30,
+                              "pctToGood":  21.33
                           },
                           {
                               "symbol":  "NVL",
@@ -1288,10 +1305,10 @@
                               "entryPrice":  9.89,
                               "badLevel":  9.31,
                               "goodLevel":  13.0,
-                              "latestPrice":  9.9,
-                              "unrealizedPct":  0.10,
-                              "pctToBad":  5.96,
-                              "pctToGood":  31.31
+                              "latestPrice":  10.1,
+                              "unrealizedPct":  2.12,
+                              "pctToBad":  7.82,
+                              "pctToGood":  28.71
                           },
                           {
                               "symbol":  "BFC",
@@ -1306,10 +1323,10 @@
                               "entryPrice":  64.5,
                               "badLevel":  61.28,
                               "goodLevel":  73.6,
-                              "latestPrice":  66,
-                              "unrealizedPct":  2.33,
-                              "pctToBad":  7.15,
-                              "pctToGood":  11.52
+                              "latestPrice":  63.6,
+                              "unrealizedPct":  -1.40,
+                              "pctToBad":  3.65,
+                              "pctToGood":  15.72
                           },
                           {
                               "symbol":  "MCH",
@@ -1324,10 +1341,10 @@
                               "entryPrice":  131,
                               "badLevel":  124.16,
                               "goodLevel":  163.8,
-                              "latestPrice":  130.5,
-                              "unrealizedPct":  -0.38,
-                              "pctToBad":  4.86,
-                              "pctToGood":  25.52
+                              "latestPrice":  126.5,
+                              "unrealizedPct":  -3.44,
+                              "pctToBad":  1.85,
+                              "pctToGood":  29.49
                           },
                           {
                               "symbol":  "POW",
@@ -1342,10 +1359,10 @@
                               "entryPrice":  13.3,
                               "badLevel":  14.21,
                               "goodLevel":  10.0,
-                              "latestPrice":  12.9,
-                              "unrealizedPct":  3.01,
-                              "pctToBad":  10.16,
-                              "pctToGood":  22.48
+                              "latestPrice":  13,
+                              "unrealizedPct":  2.26,
+                              "pctToBad":  9.31,
+                              "pctToGood":  23.08
                           },
                           {
                               "symbol":  "GEE",
@@ -1360,10 +1377,10 @@
                               "entryPrice":  58.7,
                               "badLevel":  65.10,
                               "goodLevel":  51.2,
-                              "latestPrice":  58.5,
-                              "unrealizedPct":  0.34,
-                              "pctToBad":  11.28,
-                              "pctToGood":  12.48
+                              "latestPrice":  60,
+                              "unrealizedPct":  -2.21,
+                              "pctToBad":  8.50,
+                              "pctToGood":  14.67
                           },
                           {
                               "symbol":  "AAA",
@@ -1378,10 +1395,10 @@
                               "entryPrice":  6.3,
                               "badLevel":  7.09,
                               "goodLevel":  5.86,
-                              "latestPrice":  6.14,
-                              "unrealizedPct":  2.54,
-                              "pctToBad":  15.47,
-                              "pctToGood":  4.56
+                              "latestPrice":  6.22,
+                              "unrealizedPct":  1.27,
+                              "pctToBad":  13.99,
+                              "pctToGood":  5.79
                           },
                           {
                               "symbol":  "ORS",
@@ -1396,10 +1413,10 @@
                               "entryPrice":  13.1,
                               "badLevel":  12.44,
                               "goodLevel":  18.6,
-                              "latestPrice":  13.3,
-                              "unrealizedPct":  1.53,
-                              "pctToBad":  6.47,
-                              "pctToGood":  39.85
+                              "latestPrice":  14.2,
+                              "unrealizedPct":  8.40,
+                              "pctToBad":  12.39,
+                              "pctToGood":  30.99
                           },
                           {
                               "symbol":  "BSI",
@@ -1414,10 +1431,10 @@
                               "entryPrice":  25.2,
                               "badLevel":  26.46,
                               "goodLevel":  21.25,
-                              "latestPrice":  24.1,
-                              "unrealizedPct":  4.37,
-                              "pctToBad":  9.79,
-                              "pctToGood":  11.83
+                              "latestPrice":  25.75,
+                              "unrealizedPct":  -2.18,
+                              "pctToBad":  2.76,
+                              "pctToGood":  17.48
                           },
                           {
                               "symbol":  "BVH",
@@ -1432,10 +1449,10 @@
                               "entryPrice":  54.7,
                               "badLevel":  74.26,
                               "goodLevel":  51.5,
-                              "latestPrice":  57.4,
-                              "unrealizedPct":  -4.94,
-                              "pctToBad":  29.37,
-                              "pctToGood":  10.28
+                              "latestPrice":  56.6,
+                              "unrealizedPct":  -3.47,
+                              "pctToBad":  31.20,
+                              "pctToGood":  9.01
                           },
                           {
                               "symbol":  "VOS",
@@ -1450,10 +1467,10 @@
                               "entryPrice":  10.3,
                               "badLevel":  11.12,
                               "goodLevel":  8.7,
-                              "latestPrice":  10.15,
-                              "unrealizedPct":  1.46,
-                              "pctToBad":  9.56,
-                              "pctToGood":  14.29
+                              "latestPrice":  10.2,
+                              "unrealizedPct":  0.97,
+                              "pctToBad":  9.02,
+                              "pctToGood":  14.71
                           },
                           {
                               "symbol":  "VDS",
@@ -1468,10 +1485,10 @@
                               "entryPrice":  8.65,
                               "badLevel":  9.08,
                               "goodLevel":  7.22,
-                              "latestPrice":  8.34,
-                              "unrealizedPct":  3.58,
-                              "pctToBad":  8.87,
-                              "pctToGood":  13.43
+                              "latestPrice":  8.63,
+                              "unrealizedPct":  0.23,
+                              "pctToBad":  5.21,
+                              "pctToGood":  16.34
                           },
                           {
                               "symbol":  "EVF",
@@ -1486,10 +1503,10 @@
                               "entryPrice":  10.7,
                               "badLevel":  11.24,
                               "goodLevel":  8.8,
-                              "latestPrice":  10.65,
-                              "unrealizedPct":  0.47,
-                              "pctToBad":  5.54,
-                              "pctToGood":  17.37
+                              "latestPrice":  10.8,
+                              "unrealizedPct":  -0.93,
+                              "pctToBad":  4.07,
+                              "pctToGood":  18.52
                           },
                           {
                               "symbol":  "EIB",
@@ -1504,10 +1521,10 @@
                               "entryPrice":  14.75,
                               "badLevel":  16.22,
                               "goodLevel":  13.10,
-                              "latestPrice":  14.7,
-                              "unrealizedPct":  0.34,
-                              "pctToBad":  10.34,
-                              "pctToGood":  10.88
+                              "latestPrice":  14.9,
+                              "unrealizedPct":  -1.02,
+                              "pctToBad":  8.86,
+                              "pctToGood":  12.08
                           },
                           {
                               "symbol":  "CTD",
@@ -1522,10 +1539,10 @@
                               "entryPrice":  67.7,
                               "badLevel":  71.08,
                               "goodLevel":  46.2,
-                              "latestPrice":  67.3,
-                              "unrealizedPct":  0.59,
-                              "pctToBad":  5.62,
-                              "pctToGood":  31.35
+                              "latestPrice":  67.9,
+                              "unrealizedPct":  -0.30,
+                              "pctToBad":  4.68,
+                              "pctToGood":  31.96
                           },
                           {
                               "symbol":  "CTS",
@@ -1540,10 +1557,10 @@
                               "entryPrice":  21.7,
                               "badLevel":  22.92,
                               "goodLevel":  15.35,
-                              "latestPrice":  19.95,
-                              "unrealizedPct":  8.06,
-                              "pctToBad":  14.89,
-                              "pctToGood":  23.06
+                              "latestPrice":  21.3,
+                              "unrealizedPct":  1.84,
+                              "pctToBad":  7.61,
+                              "pctToGood":  27.93
                           },
                           {
                               "symbol":  "FPT",
@@ -1558,10 +1575,10 @@
                               "entryPrice":  46.05,
                               "badLevel":  51.04,
                               "goodLevel":  40.30,
-                              "latestPrice":  47.85,
-                              "unrealizedPct":  -3.91,
-                              "pctToBad":  6.67,
-                              "pctToGood":  15.78
+                              "latestPrice":  47.4,
+                              "unrealizedPct":  -2.93,
+                              "pctToBad":  7.68,
+                              "pctToGood":  14.98
                           },
                           {
                               "symbol":  "HDG",
@@ -1576,28 +1593,64 @@
                               "entryPrice":  16.7,
                               "badLevel":  17.54,
                               "goodLevel":  11.55,
-                              "latestPrice":  15.55,
-                              "unrealizedPct":  6.89,
-                              "pctToBad":  12.80,
-                              "pctToGood":  25.72
+                              "latestPrice":  16.6,
+                              "unrealizedPct":  0.60,
+                              "pctToBad":  5.66,
+                              "pctToGood":  30.42
                           },
                           {
-                              "symbol":  "VHC",
-                              "name":  "CTCP Vĩnh Hoàn",
-                              "sector":  "Thủy sản",
-                              "direction":  "buy",
-                              "signalAtEntry":  "buy_counter_trend",
-                              "counterTrend":  true,
-                              "phase":  "watch_range",
+                              "symbol":  "DPM",
+                              "name":  "Đạm Phú Mỹ",
+                              "sector":  "Phân bón - Hóa chất",
+                              "direction":  "sell",
+                              "signalAtEntry":  "sell_confirmed",
+                              "counterTrend":  false,
+                              "phase":  "markdown_confirmed",
+                              "triggerDate":  "2026-11-18",
+                              "entryDate":  "2026-11-23",
+                              "entryPrice":  18.3,
+                              "badLevel":  19.62,
+                              "goodLevel":  15.35,
+                              "latestPrice":  17.1,
+                              "unrealizedPct":  6.56,
+                              "pctToBad":  14.74,
+                              "pctToGood":  10.23
+                          },
+                          {
+                              "symbol":  "PLX",
+                              "name":  "Xăng dầu Việt Nam",
+                              "sector":  "Dầu khí",
+                              "direction":  "sell",
+                              "signalAtEntry":  "sell_watch",
+                              "counterTrend":  false,
+                              "phase":  "watch_top",
                               "triggerDate":  "2026-11-02",
                               "entryDate":  "2026-11-23",
-                              "entryPrice":  50.2,
-                              "badLevel":  46.08,
-                              "goodLevel":  64.1,
-                              "latestPrice":  48.9,
-                              "unrealizedPct":  -2.59,
-                              "pctToBad":  5.77,
-                              "pctToGood":  31.08
+                              "entryPrice":  30.7,
+                              "badLevel":  39.71,
+                              "goodLevel":  26.55,
+                              "latestPrice":  29.7,
+                              "unrealizedPct":  3.26,
+                              "pctToBad":  33.70,
+                              "pctToGood":  10.61
+                          },
+                          {
+                              "symbol":  "GEX",
+                              "name":  "Tập đoàn Gelex",
+                              "sector":  "Điện - Năng lượng",
+                              "direction":  "sell",
+                              "signalAtEntry":  "sell_confirmed",
+                              "counterTrend":  false,
+                              "phase":  "markdown_confirmed",
+                              "triggerDate":  "2026-11-17",
+                              "entryDate":  "2026-11-23",
+                              "entryPrice":  19.85,
+                              "badLevel":  21.63,
+                              "goodLevel":  16.9,
+                              "latestPrice":  18.9,
+                              "unrealizedPct":  4.79,
+                              "pctToBad":  14.44,
+                              "pctToGood":  10.58
                           },
                           {
                               "symbol":  "BVB",
@@ -1618,60 +1671,6 @@
                               "pctToGood":  32.10
                           },
                           {
-                              "symbol":  "GEX",
-                              "name":  "Tập đoàn Gelex",
-                              "sector":  "Điện - Năng lượng",
-                              "direction":  "sell",
-                              "signalAtEntry":  "sell_confirmed",
-                              "counterTrend":  false,
-                              "phase":  "markdown_confirmed",
-                              "triggerDate":  "2026-11-17",
-                              "entryDate":  "2026-11-23",
-                              "entryPrice":  19.85,
-                              "badLevel":  21.63,
-                              "goodLevel":  16.9,
-                              "latestPrice":  18,
-                              "unrealizedPct":  9.32,
-                              "pctToBad":  20.17,
-                              "pctToGood":  6.11
-                          },
-                          {
-                              "symbol":  "PLX",
-                              "name":  "Xăng dầu Việt Nam",
-                              "sector":  "Dầu khí",
-                              "direction":  "sell",
-                              "signalAtEntry":  "sell_watch",
-                              "counterTrend":  false,
-                              "phase":  "watch_top",
-                              "triggerDate":  "2026-11-02",
-                              "entryDate":  "2026-11-23",
-                              "entryPrice":  30.7,
-                              "badLevel":  39.71,
-                              "goodLevel":  26.55,
-                              "latestPrice":  29.9,
-                              "unrealizedPct":  2.61,
-                              "pctToBad":  32.81,
-                              "pctToGood":  11.20
-                          },
-                          {
-                              "symbol":  "DPM",
-                              "name":  "Đạm Phú Mỹ",
-                              "sector":  "Phân bón - Hóa chất",
-                              "direction":  "sell",
-                              "signalAtEntry":  "sell_confirmed",
-                              "counterTrend":  false,
-                              "phase":  "markdown_confirmed",
-                              "triggerDate":  "2026-11-18",
-                              "entryDate":  "2026-11-23",
-                              "entryPrice":  18.3,
-                              "badLevel":  19.62,
-                              "goodLevel":  15.35,
-                              "latestPrice":  16.9,
-                              "unrealizedPct":  7.65,
-                              "pctToBad":  16.09,
-                              "pctToGood":  9.17
-                          },
-                          {
                               "symbol":  "STB",
                               "name":  "Ngân hàng Sài Gòn Tài Lộc",
                               "sector":  "Bank",
@@ -1684,10 +1683,10 @@
                               "entryPrice":  69,
                               "badLevel":  65.55,
                               "goodLevel":  79.9,
-                              "latestPrice":  70.5,
-                              "unrealizedPct":  2.17,
-                              "pctToBad":  7.02,
-                              "pctToGood":  13.33
+                              "latestPrice":  71.5,
+                              "unrealizedPct":  3.62,
+                              "pctToBad":  8.32,
+                              "pctToGood":  11.75
                           },
                           {
                               "symbol":  "VGC",
@@ -1702,28 +1701,10 @@
                               "entryPrice":  38.1,
                               "badLevel":  42.38,
                               "goodLevel":  34.70,
-                              "latestPrice":  39.5,
-                              "unrealizedPct":  -3.67,
-                              "pctToBad":  7.29,
-                              "pctToGood":  12.15
-                          },
-                          {
-                              "symbol":  "DPR",
-                              "name":  "Cao su Đồng Phú",
-                              "sector":  "Cao su",
-                              "direction":  "sell",
-                              "signalAtEntry":  "sell_confirmed",
-                              "counterTrend":  false,
-                              "phase":  "markdown_confirmed",
-                              "triggerDate":  "2026-11-18",
-                              "entryDate":  "2026-11-19",
-                              "entryPrice":  33,
-                              "badLevel":  36.05,
-                              "goodLevel":  30.2,
-                              "latestPrice":  33.25,
-                              "unrealizedPct":  -0.76,
-                              "pctToBad":  8.42,
-                              "pctToGood":  9.17
+                              "latestPrice":  39.3,
+                              "unrealizedPct":  -3.15,
+                              "pctToBad":  7.84,
+                              "pctToGood":  11.70
                           },
                           {
                               "symbol":  "HAH",
@@ -1738,10 +1719,10 @@
                               "entryPrice":  46.1,
                               "badLevel":  48.40,
                               "goodLevel":  39.60,
-                              "latestPrice":  46.85,
-                              "unrealizedPct":  -1.63,
-                              "pctToBad":  3.31,
-                              "pctToGood":  15.47
+                              "latestPrice":  46.8,
+                              "unrealizedPct":  -1.52,
+                              "pctToBad":  3.42,
+                              "pctToGood":  15.38
                           },
                           {
                               "symbol":  "NTL",
@@ -1756,10 +1737,10 @@
                               "entryPrice":  13.1,
                               "badLevel":  13.76,
                               "goodLevel":  8.85,
-                              "latestPrice":  11.85,
-                              "unrealizedPct":  9.54,
-                              "pctToBad":  16.12,
-                              "pctToGood":  25.32
+                              "latestPrice":  12,
+                              "unrealizedPct":  8.40,
+                              "pctToBad":  14.67,
+                              "pctToGood":  26.25
                           },
                           {
                               "symbol":  "SSB",
@@ -1774,10 +1755,10 @@
                               "entryPrice":  15.05,
                               "badLevel":  18.49,
                               "goodLevel":  12.75,
-                              "latestPrice":  14.5,
-                              "unrealizedPct":  3.65,
-                              "pctToBad":  27.52,
-                              "pctToGood":  12.07
+                              "latestPrice":  14.9,
+                              "unrealizedPct":  1.00,
+                              "pctToBad":  24.09,
+                              "pctToGood":  14.43
                           },
                           {
                               "symbol":  "PET",
@@ -1792,10 +1773,10 @@
                               "entryPrice":  50.6,
                               "badLevel":  55.00,
                               "goodLevel":  39.6,
-                              "latestPrice":  47.35,
-                              "unrealizedPct":  6.42,
-                              "pctToBad":  16.16,
-                              "pctToGood":  16.37
+                              "latestPrice":  48,
+                              "unrealizedPct":  5.14,
+                              "pctToBad":  14.58,
+                              "pctToGood":  17.50
                           },
                           {
                               "symbol":  "VJC",
@@ -1810,10 +1791,10 @@
                               "entryPrice":  136.5,
                               "badLevel":  114.56,
                               "goodLevel":  157.9,
-                              "latestPrice":  132.3,
-                              "unrealizedPct":  -3.08,
-                              "pctToBad":  13.41,
-                              "pctToGood":  19.35
+                              "latestPrice":  133.5,
+                              "unrealizedPct":  -2.20,
+                              "pctToBad":  14.19,
+                              "pctToGood":  18.28
                           },
                           {
                               "symbol":  "DCM",
@@ -1828,10 +1809,10 @@
                               "entryPrice":  30.1,
                               "badLevel":  31.60,
                               "goodLevel":  25.10,
-                              "latestPrice":  28.5,
-                              "unrealizedPct":  5.32,
-                              "pctToBad":  10.88,
-                              "pctToGood":  11.93
+                              "latestPrice":  28.6,
+                              "unrealizedPct":  4.98,
+                              "pctToBad":  10.49,
+                              "pctToGood":  12.24
                           },
                           {
                               "symbol":  "CTG",
@@ -1846,10 +1827,10 @@
                               "entryPrice":  31.85,
                               "badLevel":  27.55,
                               "goodLevel":  37.6,
-                              "latestPrice":  29.75,
-                              "unrealizedPct":  -6.59,
-                              "pctToBad":  7.39,
-                              "pctToGood":  26.39
+                              "latestPrice":  29.9,
+                              "unrealizedPct":  -6.12,
+                              "pctToBad":  7.86,
+                              "pctToGood":  25.75
                           },
                           {
                               "symbol":  "CTR",
@@ -1864,10 +1845,10 @@
                               "entryPrice":  65.3,
                               "badLevel":  68.56,
                               "goodLevel":  53.1,
-                              "latestPrice":  59.8,
-                              "unrealizedPct":  8.42,
-                              "pctToBad":  14.65,
-                              "pctToGood":  11.20
+                              "latestPrice":  59.4,
+                              "unrealizedPct":  9.04,
+                              "pctToBad":  15.42,
+                              "pctToGood":  10.61
                           },
                           {
                               "symbol":  "GMD",
@@ -1882,10 +1863,10 @@
                               "entryPrice":  52.8,
                               "badLevel":  55.44,
                               "goodLevel":  46.4,
-                              "latestPrice":  48.5,
-                              "unrealizedPct":  8.14,
-                              "pctToBad":  14.31,
-                              "pctToGood":  4.33
+                              "latestPrice":  49,
+                              "unrealizedPct":  7.20,
+                              "pctToBad":  13.14,
+                              "pctToGood":  5.31
                           },
                           {
                               "symbol":  "VSC",
@@ -1900,46 +1881,10 @@
                               "entryPrice":  13.55,
                               "badLevel":  15.04,
                               "goodLevel":  9.90,
-                              "latestPrice":  11.75,
-                              "unrealizedPct":  13.28,
-                              "pctToBad":  28.00,
-                              "pctToGood":  15.74
-                          },
-                          {
-                              "symbol":  "VPI",
-                              "name":  "Bất động sản Văn Phú",
-                              "sector":  "BĐS",
-                              "direction":  "buy",
-                              "signalAtEntry":  "buy_counter_trend",
-                              "counterTrend":  true,
-                              "phase":  "accumulation_setup",
-                              "triggerDate":  "2026-10-22",
-                              "entryDate":  "2026-11-04",
-                              "entryPrice":  61.2,
-                              "badLevel":  51.58,
-                              "goodLevel":  73.62,
-                              "latestPrice":  62.2,
-                              "unrealizedPct":  1.63,
-                              "pctToBad":  17.07,
-                              "pctToGood":  18.36
-                          },
-                          {
-                              "symbol":  "TCH",
-                              "name":  "T.chính Hoàng Huy",
-                              "sector":  "BĐS",
-                              "direction":  "buy",
-                              "signalAtEntry":  "buy_confirmed",
-                              "counterTrend":  false,
-                              "phase":  "markup_confirmed",
-                              "triggerDate":  "2026-11-04",
-                              "entryDate":  "2026-11-04",
-                              "entryPrice":  12.75,
-                              "badLevel":  11.74,
-                              "goodLevel":  14.05,
-                              "latestPrice":  11.85,
-                              "unrealizedPct":  -7.06,
-                              "pctToBad":  0.93,
-                              "pctToGood":  18.57
+                              "latestPrice":  12.25,
+                              "unrealizedPct":  9.59,
+                              "pctToBad":  22.78,
+                              "pctToGood":  19.18
                           },
                           {
                               "symbol":  "VNM",
@@ -1954,10 +1899,28 @@
                               "entryPrice":  57.4,
                               "badLevel":  60.27,
                               "goodLevel":  49.4,
-                              "latestPrice":  54.9,
-                              "unrealizedPct":  4.36,
-                              "pctToBad":  9.78,
-                              "pctToGood":  10.02
+                              "latestPrice":  55.2,
+                              "unrealizedPct":  3.83,
+                              "pctToBad":  9.18,
+                              "pctToGood":  10.51
+                          },
+                          {
+                              "symbol":  "VPI",
+                              "name":  "Bất động sản Văn Phú",
+                              "sector":  "BĐS",
+                              "direction":  "buy",
+                              "signalAtEntry":  "buy_counter_trend",
+                              "counterTrend":  true,
+                              "phase":  "accumulation_setup",
+                              "triggerDate":  "2026-10-22",
+                              "entryDate":  "2026-11-04",
+                              "entryPrice":  61.2,
+                              "badLevel":  51.58,
+                              "goodLevel":  73.62,
+                              "latestPrice":  62,
+                              "unrealizedPct":  1.31,
+                              "pctToBad":  16.81,
+                              "pctToGood":  18.74
                           },
                           {
                               "symbol":  "VIC",
@@ -1972,10 +1935,10 @@
                               "entryPrice":  234,
                               "badLevel":  263.47,
                               "goodLevel":  174.2,
-                              "latestPrice":  238.5,
-                              "unrealizedPct":  -1.92,
-                              "pctToBad":  10.47,
-                              "pctToGood":  26.96
+                              "latestPrice":  245,
+                              "unrealizedPct":  -4.7,
+                              "pctToBad":  7.54,
+                              "pctToGood":  28.90
                           },
                           {
                               "symbol":  "HSG",
@@ -1990,10 +1953,10 @@
                               "entryPrice":  11.1,
                               "badLevel":  11.66,
                               "goodLevel":  8.15,
-                              "latestPrice":  9.61,
-                              "unrealizedPct":  13.42,
-                              "pctToBad":  21.33,
-                              "pctToGood":  15.19
+                              "latestPrice":  9.7,
+                              "unrealizedPct":  12.61,
+                              "pctToBad":  20.21,
+                              "pctToGood":  15.98
                           },
                           {
                               "symbol":  "VIB",
@@ -2008,10 +1971,10 @@
                               "entryPrice":  13.6,
                               "badLevel":  14.68,
                               "goodLevel":  11.41,
-                              "latestPrice":  12.95,
-                              "unrealizedPct":  4.78,
-                              "pctToBad":  13.36,
-                              "pctToGood":  11.89
+                              "latestPrice":  13.05,
+                              "unrealizedPct":  4.04,
+                              "pctToBad":  12.49,
+                              "pctToGood":  12.57
                           },
                           {
                               "symbol":  "VRE",
@@ -2026,10 +1989,10 @@
                               "entryPrice":  22.95,
                               "badLevel":  27.96,
                               "goodLevel":  18.25,
-                              "latestPrice":  23.1,
-                              "unrealizedPct":  -0.65,
-                              "pctToBad":  21.04,
-                              "pctToGood":  21.00
+                              "latestPrice":  23.55,
+                              "unrealizedPct":  -2.61,
+                              "pctToBad":  18.73,
+                              "pctToGood":  22.51
                           },
                           {
                               "symbol":  "DGW",
@@ -2044,10 +2007,10 @@
                               "entryPrice":  40.95,
                               "badLevel":  50.37,
                               "goodLevel":  33.20,
-                              "latestPrice":  38.65,
-                              "unrealizedPct":  5.62,
-                              "pctToBad":  30.32,
-                              "pctToGood":  14.10
+                              "latestPrice":  38.55,
+                              "unrealizedPct":  5.86,
+                              "pctToBad":  30.66,
+                              "pctToGood":  13.88
                           },
                           {
                               "symbol":  "DGC",
@@ -2062,10 +2025,10 @@
                               "entryPrice":  33.3,
                               "badLevel":  38.32,
                               "goodLevel":  27.10,
-                              "latestPrice":  33.05,
-                              "unrealizedPct":  0.75,
-                              "pctToBad":  15.95,
-                              "pctToGood":  18.00
+                              "latestPrice":  33.55,
+                              "unrealizedPct":  -0.75,
+                              "pctToBad":  14.22,
+                              "pctToGood":  19.23
                           },
                           {
                               "symbol":  "PAN",
@@ -2080,10 +2043,10 @@
                               "entryPrice":  17.5,
                               "badLevel":  18.38,
                               "goodLevel":  14.4,
-                              "latestPrice":  15.25,
-                              "unrealizedPct":  12.86,
-                              "pctToBad":  20.52,
-                              "pctToGood":  5.57
+                              "latestPrice":  15.4,
+                              "unrealizedPct":  12.00,
+                              "pctToBad":  19.35,
+                              "pctToGood":  6.49
                           },
                           {
                               "symbol":  "TDP",
@@ -2098,10 +2061,10 @@
                               "entryPrice":  29.3,
                               "badLevel":  31.36,
                               "goodLevel":  20.85,
-                              "latestPrice":  27.3,
-                              "unrealizedPct":  6.83,
-                              "pctToBad":  14.87,
-                              "pctToGood":  23.63
+                              "latestPrice":  26.75,
+                              "unrealizedPct":  8.70,
+                              "pctToBad":  17.23,
+                              "pctToGood":  22.06
                           },
                           {
                               "symbol":  "PVP",
@@ -2116,10 +2079,10 @@
                               "entryPrice":  18.75,
                               "badLevel":  20.08,
                               "goodLevel":  13.7,
-                              "latestPrice":  16.1,
-                              "unrealizedPct":  14.13,
-                              "pctToBad":  24.72,
-                              "pctToGood":  14.91
+                              "latestPrice":  16.05,
+                              "unrealizedPct":  14.40,
+                              "pctToBad":  25.11,
+                              "pctToGood":  14.64
                           },
                           {
                               "symbol":  "VPL",
@@ -2134,10 +2097,10 @@
                               "entryPrice":  88.9,
                               "badLevel":  84.46,
                               "goodLevel":  102.4,
-                              "latestPrice":  97.2,
-                              "unrealizedPct":  9.34,
-                              "pctToBad":  13.11,
-                              "pctToGood":  5.35
+                              "latestPrice":  101.9,
+                              "unrealizedPct":  14.62,
+                              "pctToBad":  17.11,
+                              "pctToGood":  0.49
                           },
                           {
                               "symbol":  "VCG",
@@ -2152,10 +2115,10 @@
                               "entryPrice":  15.75,
                               "badLevel":  16.54,
                               "goodLevel":  10.55,
-                              "latestPrice":  13.25,
-                              "unrealizedPct":  15.87,
-                              "pctToBad":  24.83,
-                              "pctToGood":  20.38
+                              "latestPrice":  13.5,
+                              "unrealizedPct":  14.29,
+                              "pctToBad":  22.52,
+                              "pctToGood":  21.85
                           },
                           {
                               "symbol":  "MWG",
@@ -2170,28 +2133,10 @@
                               "entryPrice":  75.7,
                               "badLevel":  79.48,
                               "goodLevel":  53.3,
-                              "latestPrice":  69.1,
-                              "unrealizedPct":  8.72,
-                              "pctToBad":  15.02,
-                              "pctToGood":  22.87
-                          },
-                          {
-                              "symbol":  "BCM",
-                              "name":  "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex",
-                              "sector":  "BĐS KCN",
-                              "direction":  "sell",
-                              "signalAtEntry":  "sell_watch",
-                              "counterTrend":  false,
-                              "phase":  "watch_top",
-                              "triggerDate":  "2026-10-06",
-                              "entryDate":  "2026-10-27",
-                              "entryPrice":  40.55,
-                              "badLevel":  44.24,
-                              "goodLevel":  30.05,
-                              "latestPrice":  30.8,
-                              "unrealizedPct":  24.04,
-                              "pctToBad":  43.64,
-                              "pctToGood":  2.44
+                              "latestPrice":  70.8,
+                              "unrealizedPct":  6.47,
+                              "pctToBad":  12.26,
+                              "pctToGood":  24.72
                           },
                           {
                               "symbol":  "PVD",
@@ -2206,10 +2151,10 @@
                               "entryPrice":  18.75,
                               "badLevel":  21.32,
                               "goodLevel":  14.00,
-                              "latestPrice":  17.15,
-                              "unrealizedPct":  8.53,
-                              "pctToBad":  24.31,
-                              "pctToGood":  18.37
+                              "latestPrice":  16.75,
+                              "unrealizedPct":  10.67,
+                              "pctToBad":  27.28,
+                              "pctToGood":  16.42
                           },
                           {
                               "symbol":  "IJC",
@@ -2224,10 +2169,10 @@
                               "entryPrice":  7.36,
                               "badLevel":  6.30,
                               "goodLevel":  9.02,
-                              "latestPrice":  6.51,
-                              "unrealizedPct":  -11.55,
-                              "pctToBad":  3.23,
-                              "pctToGood":  38.56
+                              "latestPrice":  6.56,
+                              "unrealizedPct":  -10.87,
+                              "pctToBad":  3.96,
+                              "pctToGood":  37.50
                           },
                           {
                               "symbol":  "PDR",
@@ -2242,10 +2187,10 @@
                               "entryPrice":  12.15,
                               "badLevel":  12.76,
                               "goodLevel":  8.80,
-                              "latestPrice":  10.6,
-                              "unrealizedPct":  12.76,
-                              "pctToBad":  20.38,
-                              "pctToGood":  16.98
+                              "latestPrice":  10.7,
+                              "unrealizedPct":  11.93,
+                              "pctToBad":  19.25,
+                              "pctToGood":  17.76
                           },
                           {
                               "symbol":  "GAS",
@@ -2260,10 +2205,10 @@
                               "entryPrice":  78.1,
                               "badLevel":  82.00,
                               "goodLevel":  63.74,
-                              "latestPrice":  72.9,
-                              "unrealizedPct":  6.66,
-                              "pctToBad":  12.48,
-                              "pctToGood":  12.57
+                              "latestPrice":  71.1,
+                              "unrealizedPct":  8.96,
+                              "pctToBad":  15.33,
+                              "pctToGood":  10.35
                           },
                           {
                               "symbol":  "CII",
@@ -2278,10 +2223,10 @@
                               "entryPrice":  14.05,
                               "badLevel":  14.75,
                               "goodLevel":  9.85,
-                              "latestPrice":  11.6,
-                              "unrealizedPct":  17.44,
-                              "pctToBad":  27.16,
-                              "pctToGood":  15.09
+                              "latestPrice":  11.8,
+                              "unrealizedPct":  16.01,
+                              "pctToBad":  25.00,
+                              "pctToGood":  16.53
                           },
                           {
                               "symbol":  "DBC",
@@ -2296,10 +2241,10 @@
                               "entryPrice":  16.15,
                               "badLevel":  14.84,
                               "goodLevel":  21.1,
-                              "latestPrice":  15.4,
-                              "unrealizedPct":  -4.64,
-                              "pctToBad":  3.64,
-                              "pctToGood":  37.01
+                              "latestPrice":  15.45,
+                              "unrealizedPct":  -4.33,
+                              "pctToBad":  3.95,
+                              "pctToGood":  36.57
                           },
                           {
                               "symbol":  "MSN",
@@ -2314,10 +2259,10 @@
                               "entryPrice":  73.6,
                               "badLevel":  77.28,
                               "goodLevel":  51.0,
-                              "latestPrice":  67,
-                              "unrealizedPct":  8.97,
-                              "pctToBad":  15.34,
-                              "pctToGood":  23.88
+                              "latestPrice":  67.8,
+                              "unrealizedPct":  7.88,
+                              "pctToBad":  13.98,
+                              "pctToGood":  24.78
                           },
                           {
                               "symbol":  "PVT",
@@ -2332,10 +2277,10 @@
                               "entryPrice":  24.2,
                               "badLevel":  25.80,
                               "goodLevel":  16.85,
-                              "latestPrice":  18.15,
-                              "unrealizedPct":  25.00,
-                              "pctToBad":  42.15,
-                              "pctToGood":  7.16
+                              "latestPrice":  18.1,
+                              "unrealizedPct":  25.21,
+                              "pctToBad":  42.54,
+                              "pctToGood":  6.91
                           },
                           {
                               "symbol":  "DXG",
@@ -2350,10 +2295,10 @@
                               "entryPrice":  10.15,
                               "badLevel":  9.64,
                               "goodLevel":  13.85,
-                              "latestPrice":  10.05,
-                              "unrealizedPct":  -0.99,
-                              "pctToBad":  4.08,
-                              "pctToGood":  37.81
+                              "latestPrice":  10.2,
+                              "unrealizedPct":  0.49,
+                              "pctToBad":  5.49,
+                              "pctToGood":  35.78
                           },
                           {
                               "symbol":  "BMP",
@@ -2368,10 +2313,10 @@
                               "entryPrice":  140.5,
                               "badLevel":  160.68,
                               "goodLevel":  120,
-                              "latestPrice":  128.5,
-                              "unrealizedPct":  8.54,
-                              "pctToBad":  25.04,
-                              "pctToGood":  6.61
+                              "latestPrice":  129.5,
+                              "unrealizedPct":  7.83,
+                              "pctToBad":  24.08,
+                              "pctToGood":  7.34
                           },
                           {
                               "symbol":  "VCI",
@@ -2386,10 +2331,10 @@
                               "entryPrice":  18.6,
                               "badLevel":  23.54,
                               "goodLevel":  15.45,
-                              "latestPrice":  17.4,
-                              "unrealizedPct":  6.45,
-                              "pctToBad":  35.29,
-                              "pctToGood":  11.21
+                              "latestPrice":  18,
+                              "unrealizedPct":  3.23,
+                              "pctToBad":  30.78,
+                              "pctToGood":  14.17
                           }
                       ]
 }
